@@ -1,0 +1,1 @@
+# Panchkarma-Therapy-Scheduling-and-Severity-Analysis-Using-AI-Model
